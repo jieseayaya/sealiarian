@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+
+    <link href="style.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body>
+
+    <nav>
+        <!-- Logo -->
+        <div class="logo">
+            <img src="pic/logo.png" class="img-logo">
+        </div>
+
+        <!-- 漢堡選單 -->
+        <button class="menu-btn" onclick="toggleMenu()">
+            ☰
+        </button>
+
+        <!-- 背景遮罩 -->
+        <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+
+        <!-- 右側導覽選單 -->
+        <div class="nav-links" id="navLinks">
+
+            <button class="close-btn" onclick="toggleMenu()">
+                ✕
+            </button>
+
+            <a href="index.php">首頁</a>
+            <a href="student.php">學生管理</a>
+            <a href="score.php">成績管理</a>
+            <a href="permission.php">權限管理</a>
+            <a href="logout.php">登出</a>
+
+        </div>
+    </nav>
+
+    <!-- 網頁內容 -->
+    <div class="box">
+        <div class=""></div>
+            04｜INFJ｜北部大學ㄉ資管系苦命研究生<br>
+            可以叫我  海海、海、Sealia 之類的～<br>
+            很愛做計劃 但很常不按照計劃走
+        </div>
+    </div>
+
+    <div class="box">
+        <p class="title">有興趣ㄉCP</p><hr>
+        <table>
+            <tr>
+                <td><img src="pic/th.png" class="country"></td>
+                <td><p>JimmySea、WilliamEst、TayNew、MilkLove、NamtanFilm、TeeteePor...<br>
+                    其他家路過有糖也會吃～比較熟 GMM、DMD；初代的 2561、BOC</p>
+                </td>
+            </tr>
+            <tr>
+                <td><img src="pic/tw.png" class="country"></td>
+                <td><p>安俊朋 林嘉威、余晉 吳岳擎、徐愷 林毓桐...<br>
+                    （好希望台腐可以逐漸壯大嗚嗚嗚...）</p>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="box">
+        <p class="title">看過的BL劇</p><hr>
+        <p>從2020年開始，<a href="">全部清單</a></p>
+        <p>各國入坑劇分別是：</p>
+        <table class="country-table">
+            <tr>
+                <td><img src="pic/tw.png" class="country">2020｜HIStory2－越界</td>
+                <td><img src="pic/kr.png" class="country">2021｜在你視線停留的地方</td>
+                <td><img src="pic/cn.png" class="country">2021｜山河令</td>
+                <td><img src="pic/th.png" class="country">2021｜只因我們天生一對</td>
+                <td><img src="pic/gb.png" class="country">2022｜戀愛修課</td>
+                <td><img src="pic/se.png" class="country">2022｜王儲的抉擇</td>
+                <td><img src="pic/fr.png" class="country">2023｜SKAM FRANCE S3</td>
+                <td><img src="pic/hk.png" class="country">2023｜樓下來的人</td>
+                <td><img src="pic/jp.png" class="country">2023｜經典杯子蛋糕</td>
+                <td><img src="pic/ca.png" class="country">2025｜Heated Rivalry</td>
+            </tr>
+        </table>
+    </div>
+
+    
+    <script>
+        function toggleMenu() {
+
+            document.getElementById("navLinks")
+                .classList.toggle("active");
+
+            document.getElementById("overlay")
+                .classList.toggle("active");
+
+        }
+    </script>
+
+</body>
+</html>
