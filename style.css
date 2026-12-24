@@ -236,3 +236,19 @@ p {
     }
 }
 
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+
+    background-image: url("pic/y_bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+@media (max-width: 768px) {
+    body::before {
+        background-image: url("pic/l_bg.jpg");
+    }
+}
